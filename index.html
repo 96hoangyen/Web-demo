@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Top 10 Restaurants in Houston</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Roboto&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+    h1, h5 {
+      font-family: 'Oswald', sans-serif;
+    }
+    .text-shadow {
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    .sidebar {
+      background-color: #e3f2fd;
+      min-height: 100vh;
+    }
+    footer {
+      background-color: #00205B;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header class="mb-4">
+    <video autoplay muted loop playsinline style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+      <source src="videos/Restaurant.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </header>
+
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar -->
+      <aside class="col-md-2 sidebar p-3">
+        <h5 class="fw-bold mb-3">Restaurant List</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="#rest1">Hugo’s</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest2">Pappadeaux’s</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest3">Uchi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest4">Brennan’s of Houston</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest5">Killen’s BBQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest6">Nancy’s Hustle</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest7">Green Seed Vegan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest8">Lindiana’s Vegan Kitchen</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest9">Trendy Vegan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rest10">Quan Yin Vegan Restaurant</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main content -->
+      <main class="col-md-10 p-4">
+        <section class="my-5 text-white" style="background: url('https://media4.giphy.com/media/xUA7bjfr8Q1BB3LbJm/giphy.gif') center/cover no-repeat; padding: 3rem 1rem; border-radius: 1rem;">
+          <div style="background-color: rgba(0, 0, 0, 0.65); padding: 2rem; border-radius: 1rem;">
+            <h2 class="text-center fw-bold">Top 10 Restaurants in Houston</h2>
+            <p class="lead text-center">
+              From sizzling Cajun seafood to award-winning sushi, and from slow-smoked Texas BBQ to vibrant vegan Tex-Mex, Houston offers a rich and delicious culinary landscape.
+              These 10 restaurants represent the best the city has to offer—highly rated by locals and travelers alike for their taste, creativity, ambiance, and cultural influence.
+              Whether you’re exploring Southern traditions or modern plant-based innovation, this curated list has something for every foodie.
+            </p>
+          </div>
+        </section>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col" id="rest1">
+  <div class="card h-100">
+    <img src="images/hugos.jpg" class="card-img-top" alt="Hugo’s">
+    <div class="card-body">
+      <h5 class="card-title">Hugo’s</h5>
+      <p class="card-text">Authentic Mexican cuisine in a restored Latin-inspired building.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 1600 Westheimer Rd, Houston, TX 77006</li>
+        <li><strong>⏰ Hours:</strong> Mon–Sun: 11am–9pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.7/5</li>
+        <li><strong>📞 Phone:</strong> (281) 564-3733</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.yelp.com/menu/quan-yin-houston" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.yelp.com/biz/quan-yin-houston" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.hugosrestaurant.net/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest2">
+  <div class="card h-100">
+    <img src="images/pappadeaux.jpg" class="card-img-top" alt="Pappadeaux’s">
+    <div class="card-body">
+      <h5 class="card-title">Pappadeaux’s</h5>
+      <p class="card-text">Seafood dishes with Cajun flair and vibrant atmosphere.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 6015 Westheimer Rd, Houston, TX 77057</li>
+        <li><strong>⏰ Hours:</strong> Sun–Thu: 11am–10pm, Fri–Sat: 11am–11pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.5/5</li>
+        <li><strong>📞 Phone:</strong> (832) 649-3826</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://pappadeaux.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://pappadeaux.com/order" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://pappadeaux.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest3">
+  <div class="card h-100">
+    <img src="images/uchi.jpg" class="card-img-top" alt="Uchi">
+    <div class="card-body">
+      <h5 class="card-title">Uchi</h5>
+      <p class="card-text">Award-winning sushi and innovative Japanese cuisine.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 904 Westheimer Rd, Houston, TX 77006</li>
+        <li><strong>⏰ Hours:</strong> Mon–Sun: 4pm–10pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.8/5</li>
+        <li><strong>📞 Phone:</strong> (832) 767-5677</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://uchirestaurants.com/houston/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://uchirestaurants.com/houston/reservations" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://uchirestaurants.com/houston/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest4">
+  <div class="card h-100">
+    <img src="images/brennans.jpg" class="card-img-top" alt="Brennan’s of Houston">
+    <div class="card-body">
+      <h5 class="card-title">Brennan’s of Houston</h5>
+      <p class="card-text">Upscale Creole cuisine with Southern charm.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 3300 Smith St, Houston, TX 77006</li>
+        <li><strong>⏰ Hours:</strong> Mon–Sun: 11am–9pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.7/5</li>
+        <li><strong>📞 Phone:</strong> (832) 212-5484</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.brennanshouston.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.brennanshouston.com/reservations" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.brennanshouston.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest5">
+  <div class="card h-100">
+    <img src="images/killens.jpg" class="card-img-top" alt="Killen’s BBQ">
+    <div class="card-body">
+      <h5 class="card-title">Killen’s BBQ</h5>
+      <p class="card-text">Texas-style barbecue smoked to perfection.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 3613 E Broadway St, Pearland, TX 77581</li>
+        <li><strong>⏰ Hours:</strong> Wed–Sun: 11am–8pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.6/5</li>
+        <li><strong>📞 Phone:</strong> (346) 571-7931</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.killensbarbecue.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.killensbarbecue.com/" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.killensbarbecue.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest6">
+  <div class="card h-100">
+    <img src="images/nancys.jpg" class="card-img-top" alt="Nancy’s Hustle">
+    <div class="card-body">
+      <h5 class="card-title">Nancy’s Hustle</h5>
+      <p class="card-text">Modern bistro known for cozy vibes and creative plates.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 2704 Polk St A, Houston, TX 77003</li>
+        <li><strong>⏰ Hours:</strong> Tue–Sun: 5pm–10pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.6/5</li>
+        <li><strong>📞 Phone:</strong> (281) 485-2272</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.nancyshustle.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.nancyshustle.com/reservations" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.nancyshustle.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest7">
+  <div class="card h-100">
+    <img src="images/greenseed.jpg" class="card-img-top" alt="Green Seed Vegan">
+    <div class="card-body">
+      <h5 class="card-title">Green Seed Vegan</h5>
+      <p class="card-text">Gourmet vegan burgers, paninis & smoothies.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 4320 Almeda Rd, Houston, TX 77004</li>
+        <li><strong>⏰ Hours:</strong> Tue–Sun: 11am–8pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.5/5</li>
+        <li><strong>📞 Phone:</strong> (713) 522-9711</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.greenseedvegan.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.greenseedvegan.com/order" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.greenseedvegan.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest8">
+  <div class="card h-100">
+    <img src="images/lindianas.jpg" class="card-img-top" alt="Lindiana’s Vegan Kitchen">
+    <div class="card-body">
+      <h5 class="card-title">Lindiana’s Vegan Kitchen</h5>
+      <p class="card-text">Southern comfort food, 100% plant-based.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> Multiple food truck locations (check site)</li>
+        <li><strong>⏰ Hours:</strong> Vary by location</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.4/5</li>
+        <li><strong>📞 Phone:</strong> (713) 522-4808</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.lindianasvegankitchen.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.lindianasvegankitchen.com/order" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.lindianasvegankitchen.com/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest9">
+  <div class="card h-100">
+    <img src="images/trendyvegan.jpg" class="card-img-top" alt="Trendy Vegan">
+    <div class="card-body">
+      <h5 class="card-title">Trendy Vegan</h5>
+      <p class="card-text">Fresh and flavorful vegan meals with modern flair.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 8321 Broadway St, Houston, TX 77061</li>
+        <li><strong>⏰ Hours:</strong> Mon–Sat: 11am–8pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.6/5</li>
+        <li><strong>📞 Phone:</strong> (713) 527-9137</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.trendyveganhouston.com/menu" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.trendyveganhouston.com/order" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.instagram.com/trendyveganhtx/" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+
+<div class="col" id="rest10">
+  <div class="card h-100">
+    <img src="images/quanyin.jpg" class="card-img-top" alt="Quan Yin Vegan Restaurant">
+    <div class="card-body">
+      <h5 class="card-title">Quan Yin Vegan Restaurant</h5>
+      <p class="card-text">Traditional Asian-style vegan cuisine with a peaceful ambiance.</p>
+      <ul class="list-unstyled">
+        <li><strong>📍 Address:</strong> 10804 Bellaire Blvd E, Houston, TX 77072</li>
+        <li><strong>⏰ Hours:</strong> Tue–Sun: 11am–9pm</li>
+        <li><strong>⭐ Rating:</strong> ⭐ 4.6/5</li>
+        <li><strong>📞 Phone:</strong> (281) 564-3733</li>
+      </ul>
+      <div class="d-flex gap-2 mt-2 mb-3">
+        <a class="btn btn-outline-secondary btn-sm" href="https://www.yelp.com/menu/quan-yin-houston" target="_blank">🍽️ View Menu</a>
+        <a class="btn btn-outline-primary btn-sm" href="https://www.yelp.com/biz/quan-yin-houston" target="_blank">🛵 Order Online</a>
+      </div>
+      <a class="btn btn-primary" href="https://www.houstonvegansociety.com/quan-yin" target="_blank">Visit Website</a>
+    </div>
+  </div>
+</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 H-Town Gems. All rights reserved.
+  </footer>
+</body>
+</html>

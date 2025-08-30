@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subscribe - Houston Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Oswald&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+  
+    h1, h2, h3, h4, h5 {
+      font-family: 'Oswald', sans-serif;
+    }
+  
+    .container {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+  
+    .form-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+  
+    .left, .right {
+      flex: 1;
+      min-width: 300px;
+      padding: 30px;
+    }
+  
+    .left {
+      background-color: #00205B; /* UHD Blue */
+      color: white;
+    }
+  
+    .left img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+  
+    .left ul {
+      list-style: none;
+      padding: 0;
+    }
+  
+    .left li {
+      margin-bottom: 10px;
+    }
+  
+    .right label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  
+    .right input[type="text"],
+    .right input[type="email"],
+    .right input[type="tel"],
+    .right select,
+    .right textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+  
+    .right input[type="checkbox"],
+    .right input[type="radio"] {
+      margin-right: 8px;
+    }
+  
+    .right button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #BA0C2F; /* UHD Red */
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+  
+    .right button:hover {
+      background-color: #8b0a24; /* Darker UHD Red on hover */
+    }
+  
+    small {
+      display: block;
+      margin-top: 10px;
+      color: gray;
+    }
+  
+    footer {
+      background-color: #00205B; /* UHD Blue */
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Subscribe for the Latest Houston Events</h1>
+    <div class="form-wrapper">
+      <div class="left">
+        <img src="images/best-houston-neighborhoods.png" alt="Houston Skyline">
+        <h2>Why Subscribe?</h2>
+        <ul>
+          <li>🎉 Stay up-to-date with Houston's hottest events</li>
+          <li>🌮 Discover food festivals and local markets</li>
+          <li>🎶 Get early access to concerts and shows</li>
+        </ul>
+      </div>
+      <div class="right">
+        <h3>Join the Fun!</h3>
+        <form method="post" action="http://www.randyconnolly.com/tests/process.php">
+          <label for="first-name">First Name</label>
+          <input type="text" id="first-name" name="first-name" required>
+
+          <label for="last-name">Last Name</label>
+          <input type="text" id="last-name" name="last-name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone">
+
+          <label for="interests">What are you interested in?</label>
+          <input type="text" id="interests" name="interests" placeholder="e.g. festivals, art, food">
+
+          <label><input type="checkbox" name="newsletter"> Sign me up for the newsletter</label>
+
+          <label for="comments">Comments or Suggestions</label>
+          <textarea id="comments" name="comments" rows="3"></textarea>
+
+          <label for="event-type">Favorite Event Type</label>
+          <select id="event-type" name="event-type">
+            <option value="">-- Please choose --</option>
+            <option value="music">Live Music</option>
+            <option value="food">Food Events</option>
+            <option value="outdoors">Outdoor Fun</option>
+            <option value="art">Art & Culture</option>
+          </select>
+
+          <p>Preferred Contact Method:</p>
+          <label><input type="radio" name="contact" value="email" checked> Email</label>
+          <label><input type="radio" name="contact" value="phone"> Phone</label>
+
+          <button type="submit">Subscribe</button>
+          <small>No spam ever. Unsubscribe anytime.</small>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 H-Town Gems. All rights reserved.
+  </footer>
+</body>
+</html>

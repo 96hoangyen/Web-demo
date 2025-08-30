@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Top 10 Entertainment in Houston</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Roboto&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: url('http://www.google.com/logos/doodles/2020/lantern-festival-2020-6753651837108284-2xa.gif') center/cover no-repeat fixed;
+      margin: 0;
+      padding: 0;
+      color: black;
+    }
+
+    h1, h2, h3, h5 {
+      font-family: 'Oswald', sans-serif;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 3fr 1fr;
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .countdown, .links {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 0.95em;
+      height: fit-content;
+    }
+
+    .content {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .spot {
+      background: linear-gradient(to bottom right, #fff0f5, #ffffff);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+      margin-bottom: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .spot:hover {
+      transform: scale(1.02);
+    }
+
+    .spot h2 {
+      background-color: #ff9999;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .spot img {
+      max-width: 500px;
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 10px auto 5px;
+      border-radius: 8px;
+    }
+
+    .details {
+      font-size: 0.9em;
+      font-weight: bold;
+      color: #333;
+      line-height: 1.8;
+      margin: 5px 0 10px;
+    }
+
+    .links a {
+      display: block;
+      margin: 8px 0;
+      text-decoration: none;
+      font-weight: bold;
+      color: #333;
+    }
+
+    footer {
+      background-color: #00205B;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ Video Header -->
+  <header class="mb-4">
+    <video autoplay muted loop playsinline style="width: 100%; max-height: 450px; object-fit: cover; display: block;">
+      <source src="videos/Houston logo.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </header>
+
+  <!-- ✅ Title Section -->
+  <header class="py-5" style="background-color: white; border-radius: 1rem; margin: 20px auto; max-width: 1000px; text-align: center;">
+    <div style="padding: 2rem;">
+      <h1 style="font-size: 2.8rem; font-weight: bold; color: #000;">Top 10 Entertainment in Houston</h1>
+      <p style="font-size: 1.2rem; color: #333; max-width: 800px; margin: 20px auto 0;">
+        Explore the vibrant world of Houston entertainment—from thrilling sports arenas and world-class museums to family attractions and cultural gems. These top 10 spots promise unforgettable experiences for locals and visitors alike.
+      </p>
+    </div>
+  </header>
+
+  <!-- ✅ Main Grid Layout -->
+  <main>
+    <!-- Countdown Timer -->
+    <aside class="countdown">
+      <h3>🎉 Upcoming National Cultural Event Countdown</h3>
+      <p><strong>Event Date:</strong> April 30</p>
+      <div id="timer">Loading...</div>
+    </aside>
+
+<section class="content">
+
+<div class="spot" id="minute-maid-park">
+  <h2><a href="https://www.mlb.com/astros/ballpark" target="_blank">Minute Maid Park</a></h2>
+  <div class="details">📍 501 Crawford St, Houston, TX 77002<br>⏰ 9am – 5pm<br>⭐ 4.7</div>
+  <img alt="Minute Maid Park" src="images/minute-maid-park.png" />
+  <p style="font-style: italic; color: #444;">
+    Home of the Houston Astros, this state-of-the-art stadium features a retractable roof, unique train-themed design, and exciting baseball action in the heart of downtown.
+  </p>
+</div>
+
+<div class="spot" id="museum-of-fine-arts-houston">
+  <h2><a href="https://www.mfah.org/" target="_blank">Museum of Fine Arts Houston</a></h2>
+  <div class="details">📍 1001 Bissonnet St, Houston, TX 77005<br>⏰ 11am – 5pm<br>⭐ 4.8</div>
+  <img alt="Museum of Fine Arts Houston" src="images/museum-fine-arts-houston.png" />
+  <p style="font-style: italic; color: #444;">
+    One of the largest art museums in the U.S., MFAH hosts a vast collection of art spanning centuries and continents, plus regular exhibitions and a beautiful sculpture garden.
+  </p>
+</div>
+
+<div class="spot" id="nrg-stadium-rodeo-houston">
+  <h2><a href="https://www.rodeohouston.com/" target="_blank">NRG Stadium Rodeo Houston</a></h2>
+  <div class="details">📍 8825 Kirby Dr, Houston, TX 77054<br>⏰ Seasonal Events<br>⭐ 4.6</div>
+  <img alt="NRG Stadium Rodeo Houston" src="images/nrg-park-stadium-rodeo.png" />
+  <p style="font-style: italic; color: #444;">
+    The epicenter for the world-famous Houston Livestock Show and Rodeo, NRG Stadium also hosts concerts, NFL games, and large-scale events throughout the year.
+  </p>
+</div>
+
+<div class="spot" id="space-center-houston">
+  <h2><a href="https://spacecenter.org/" target="_blank">Space Center Houston</a></h2>
+  <div class="details">📍 1601 NASA Road 1, Houston, TX 77058<br>⏰ 10am – 5pm<br>⭐ 4.7</div>
+  <img alt="Space Center Houston" src="images/space-center-houston.png" />
+  <p style="font-style: italic; color: #444;">
+    NASA’s official visitor center features real spacecraft, astronaut training simulators, mission control tours, and immersive space exhibits for all ages.
+  </p>
+</div>
+
+<div class="spot" id="theatre-under-the-stars">
+  <h2><a href="https://www.tuts.com/" target="_blank">Theatre Under the Stars</a></h2>
+  <div class="details">📍 800 Bagby St, Houston, TX 77002<br>⏰ Showtimes Vary<br>⭐ 4.6</div>
+  <img alt="Theatre Under the Stars" src="images/theatre-under-stars.png" />
+  <p style="font-style: italic; color: #444;">
+    This iconic Houston venue brings Broadway musicals and community theater to life with professional productions, local talent, and open-air summer shows.
+  </p>
+</div>
+
+<div class="spot" id="toyota-center">
+  <h2><a href="https://www.toyotacenter.com/" target="_blank">Toyota Center</a></h2>
+  <div class="details">📍 1510 Polk St, Houston, TX 77002<br>⏰ Varies by Event<br>⭐ 4.5</div>
+  <img alt="Toyota Center" src="images/toyota-center.png" />
+  <p style="font-style: italic; color: #444;">
+    Home of the Houston Rockets, the Toyota Center is a premier indoor arena hosting NBA games, concerts, comedy tours, and other high-energy events.
+  </p>
+</div>
+
+<div class="spot" id="downtown-aquarium">
+  <h2><a href="https://www.aquariumrestaurants.com/downtownaquariumhouston/" target="_blank">Downtown Aquarium</a></h2>
+  <div class="details">📍 410 Bagby St, Houston, TX 77002<br>⏰ 10am – 8:30pm<br>⭐ 4.3</div>
+  <img alt="Downtown Aquarium" src="images/downtown-aquarium.png" />
+  <p style="font-style: italic; color: #444;">
+    A unique blend of marine life exhibits, rides, and restaurants, this family-friendly destination features a 500,000-gallon aquarium and thrilling outdoor attractions.
+  </p>
+</div>
+
+<div class="spot" id="houston-museum-of-natural-science">
+  <h2><a href="https://www.hmns.org/" target="_blank">Houston Museum of Natural Science</a></h2>
+  <div class="details">📍 5555 Hermann Park Dr, Houston, TX 77030<br>⏰ 9am – 5pm<br>⭐ 4.8</div>
+  <img alt="Houston Museum of Natural Science" src="images/houston-museum-natural-science.png" />
+  <p style="font-style: italic; color: #444;">
+    This world-class museum showcases everything from dinosaur fossils and mummies to gemstones, wildlife dioramas, a planetarium, and a butterfly center.
+  </p>
+</div>
+
+<div class="spot" id="houston-zoo">
+  <h2><a href="https://www.houstonzoo.org/" target="_blank">Houston Zoo</a></h2>
+  <div class="details">📍 6200 Hermann Park Dr, Houston, TX 77030<br>⏰ 9am – 5pm<br>⭐ 4.7</div>
+  <img alt="Houston Zoo" src="images/houston-zoo.png" />
+  <p style="font-style: italic; color: #444;">
+    A lush 55-acre zoological park housing over 6,000 animals, including elephants, gorillas, and big cats—perfect for families, nature lovers, and education.
+  </p>
+</div>
+
+<div class="spot" id="kemah-boardwalk">
+  <h2><a href="https://www.kemahboardwalk.com/" target="_blank">Kemah Boardwalk</a></h2>
+  <div class="details">📍 215 Kipp Ave, Kemah, TX 77565<br>⏰ 12pm – 9pm<br>⭐ 4.5</div>
+  <img alt="Kemah Boardwalk" src="images/kemah-boardwalk.png" />
+  <p style="font-style: italic; color: #444;">
+    A waterfront amusement park offering rides, restaurants, live music, and games—just 20 miles from Houston, with beautiful views of Galveston Bay.
+  </p>
+</div>    </section>
+
+    <!-- Quick Links Sidebar -->
+    <aside class="links">
+      <h3>🔗 Quick Links</h3>
+      <a href="#minute-maid-park">Minute Maid Park</a>
+      <a href="#museum-of-fine-arts-houston">Museum of Fine Arts Houston</a>
+      <a href="#nrg-stadium-rodeo-houston">NRG Stadium Rodeo Houston</a>
+      <a href="#space-center-houston">Space Center Houston</a>
+      <a href="#theatre-under-the-stars">Theatre Under the Stars</a>
+      <a href="#toyota-center">Toyota Center</a>
+      <a href="#downtown-aquarium">Downtown Aquarium</a>
+      <a href="#houston-museum-of-natural-science">Houston Museum of Natural Science</a>
+      <a href="#houston-zoo">Houston Zoo</a>
+      <a href="#kemah-boardwalk">Kemah Boardwalk</a>
+    </aside>
+  </main>
+
+  <!-- ✅ Countdown Script -->
+  <script>
+    const timer = document.getElementById("timer");
+    const eventDate = new Date("April 30, 2025 00:00:00").getTime();
+    setInterval(() => {
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+      const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const s = Math.floor((distance % (1000 * 60)) / 1000);
+      timer.innerHTML = `${d}d ${h}h ${m}m ${s}s`;
+    }, 1000);
+  </script>
+
+  <!-- ✅ Footer -->
+  <footer>
+    &copy; 2025 H-Town Gems. All rights reserved.
+  </footer>
+</body>
+</html>
